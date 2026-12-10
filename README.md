@@ -13,11 +13,6 @@ A stereo delay (VST3): the dry signal never passes through any filter, all color
 - Graph of the repeats and a 6-second history of input, wet signal and ducking.
 - At MIX = 0 the output is bit-identical to the input, zero latency. There is also a small hidden surprise at maximum feedback.
 
-## Download
-
-Get the latest build from the [Releases](../../releases) page: `NeuroDelay-VST3-win64-v0.1.0.zip`.
-Unzip it and copy `NeuroDelay.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
 ## Status
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.

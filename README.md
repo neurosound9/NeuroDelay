@@ -1,6 +1,6 @@
 # NeuroDelay
 
-A stereo delay (VST3): the dry signal never passes through any filter, all coloring happens inside the feedback loop. Free, non-commercial, part of the Neuro plugin family.
+A stereo delay (VST3): the dry signal never passes through any filter, all coloring happens inside the feedback loop. Part of the Neuro Audio plugin family.
 
 ![NeuroDelay](NeuroDelay-screenshot.png)
 
@@ -23,7 +23,3 @@ Unzip it and copy `NeuroDelay.vst3` to `C:\Program Files\Common Files\VST3\` (ad
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
 - Native AAX for Pro Tools is not available yet (it needs Avid developer signing).
 - The source code is not published.
-
-## License
-
-Free to use for personal and professional audio work, with no warranty. See [LICENSE.txt](LICENSE.txt). Built with JUCE and the VST3 SDK.
